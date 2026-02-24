@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "866924274710",
+    "project_id": "qrcodeattendance-8d82d",
+    "storage_bucket": "qrcodeattendance-8d82d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866924274710:android:2d60a7042b08da76590137",
+        "android_client_info": {
+          "package_name": "com.example.qrcodeattendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA83BgQ_Gv7opQ0QNN_tnRgPOgfacebqXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

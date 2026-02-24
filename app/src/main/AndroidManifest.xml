@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.qrcodeattendance">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <application
+        android:allowBackup="true"
+        android:label="QR Code Attendance"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/qrcodeattendanceicon"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QRCodeAttendance"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity android:name=".auth.RegisterActivity" />
+        <activity android:name=".auth.ForgotPasswordActivity" />
+        <activity android:name=".auth.StudentLoginActivity" />
+        <activity android:name=".auth.TeacherLoginActivity" />
+        <activity android:name=".events.EventsActivity" />
+        <activity android:name=".events.EventDetailsActivity" />
+        <activity android:name=".events.CreateEventActivity" />
+        <activity android:name=".attendance.StudentAttendanceActivity" />
+        <activity android:name=".eventmembers.EventMembersActivity" />
+        <activity android:name=".eventmembers.AddMemberActivity" />
+        <activity android:name=".eventmembers.EventMemberDetailsActivity" />
+        <activity android:name=".attendance.StudentScansActivity"/>
+
+
+
+
+
+
+
+    </application>
+
+
+
+</manifest>

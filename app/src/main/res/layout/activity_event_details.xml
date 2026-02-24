@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Nom de la séance -->
+    <TextView
+        android:id="@+id/txtName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nom de la séance"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/txtDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date : ---"
+        android:textSize="16sp"
+        android:layout_marginBottom="4dp"/>
+
+    <!-- Horaire -->
+    <TextView
+        android:id="@+id/txtTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Horaire : --:-- - --:--"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Salle -->
+    <TextView
+        android:id="@+id/txtLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Salle : ---"
+        android:layout_marginTop="8dp"/>
+
+    <!-- QR Code -->
+    <ImageView
+        android:id="@+id/qrEvent"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="32dp"
+        android:contentDescription="QR Code de la séance"
+        app:srcCompat="@drawable/ic_back" />
+
+    <!-- Bouton membres -->
+    <Button
+        android:id="@+id/buttonMembers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Voir les membres"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>
